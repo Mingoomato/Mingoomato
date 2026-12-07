@@ -1,21 +1,15 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/notebook-mobile.svg" />
-  <img src="./assets/notebook.svg" width="100%" alt="Mingyu's notebook. AI and backend: Python, FastAPI, TypeScript, React, Electron, C++, Linux, Docker. Interests: agents, local documents, biological data. Exploring PyTorch and PennyLane." />
-</picture>
+<a href="https://mingoomato.github.io/Mingoomato/"><img src="./assets/mingoomato-banner.png" width="100%" alt="Mingoomato — Mingyu, AI and backend. A glossy tomato against a burgundy background." /></a>
 
-<br />
+I'm **Mingyu**. I build AI and backend software and spend time on local knowledge tools, biological data, maths, and Linux.
 
-I'm **Mingyu**. I mostly write AI and backend software.  
-I also spend time on biological data, maths, and Linux.
+**[Visit my portfolio and rotate the tomato ↗](https://mingoomato.github.io/Mingoomato/)** · [mj@mythimoo.com](mailto:mj@mythimoo.com)
 
-## Things I build
+## Selected work
 
 **[Folding-JimiJimi](https://github.com/Mingoomato/Folding-JimiJimi)**  
 An app for searching local documents, answering with sources, and making edits you can undo.
 
 `TypeScript` `React` `Electron` `Python` `FastAPI`
-
-<br />
 
 **[Orchestrate-the-TEAM](https://github.com/Mingoomato/Orchestrate-the-TEAM)**  
 A tool for splitting research work between agents, keeping checkpoints, and checking their outputs.
@@ -28,8 +22,6 @@ A tool for splitting research work between agents, keeping checkpoints, and chec
 A tool for bringing protein data from different sources into one place to explore.
 
 `Python` `FastAPI` `Bioinformatics`
-
-<br />
 
 **[LLMWiki](https://github.com/Mingoomato/FOLDING_LLMWIKI_Technical)**  
 Design notes, evaluation protocols, and small reference implementations for local knowledge tools. The integrated app is Folding-JimiJimi, above.
@@ -66,6 +58,9 @@ I use AI tools extensively. My focus is on requirements, architecture, integrati
 
 </details>
 
-<br />
+## Stack
 
-[mj@mythimoo.com](mailto:mj@mythimoo.com)
+- **AI & backend** · Python · FastAPI
+- **Interfaces** · TypeScript · React · Electron
+- **Systems** · C++ · Linux · Docker
+- **Exploring** · PyTorch · PennyLane

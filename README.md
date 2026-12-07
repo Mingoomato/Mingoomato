@@ -9,26 +9,23 @@ I'm **Mingyu**. I build AI and backend software and spend time on local knowledg
 **[Folding-JimiJimi](https://github.com/Mingoomato/Folding-JimiJimi)**  
 An app for searching local documents, answering with sources, and making edits you can undo.
 
-`TypeScript` `React` `Electron` `Python` `FastAPI`
-
 **[Orchestrate-the-TEAM](https://github.com/Mingoomato/Orchestrate-the-TEAM)**  
 A tool for splitting research work between agents, keeping checkpoints, and checking their outputs.
-
-`Python` `Gemini` `ReAct`
 
 ## Research notes
 
 **[ProteinScope](https://github.com/Mingoomato/ProteinScope)**  
 A tool for bringing protein data from different sources into one place to explore.
 
-`Python` `FastAPI` `Bioinformatics`
-
 **[LLMWiki](https://github.com/Mingoomato/FOLDING_LLMWIKI_Technical)**  
 Design notes, evaluation protocols, and small reference implementations for local knowledge tools. The integrated app is Folding-JimiJimi, above.
 
-`Architecture notes` `Evaluation` `Reference code`
+## Tech stack
 
-## Private notebook
+<img src="./assets/mingoomato-stack.png" width="480" alt="AI &amp; backend: Python, FastAPI. Interfaces: TypeScript, React, Electron. Systems: C++, Linux, Docker. Exploring: PyTorch, PennyLane." />
+
+<details>
+<summary>Private notebook</summary>
 
 A few projects whose source I keep private:
 
@@ -37,6 +34,8 @@ A few projects whose source I keep private:
 - **Quant research** — Experiments with financial time series and systematic trading.
 - **Spec2Release** — Experiments with tools for organising software development.
 - **Video tools** — A local project for creating narrated short videos.
+
+</details>
 
 ## Linux practice
 
@@ -57,10 +56,3 @@ Contributed search improvements, API integration, responsive tables, and fronten
 I use AI tools extensively. My focus is on requirements, architecture, integration, testing, and debugging. Each repository documents what is implemented and what has been checked.
 
 </details>
-
-## Stack
-
-- **AI & backend** · Python · FastAPI
-- **Interfaces** · TypeScript · React · Electron
-- **Systems** · C++ · Linux · Docker
-- **Exploring** · PyTorch · PennyLane

@@ -88,8 +88,7 @@ nav a,
   gap: 30px;
   padding-block: 46px;
 }
-.micro,
-.stack {
+.micro {
   font: 700 11px/1.5 var(--mono);
   letter-spacing: 0.13em;
 }
@@ -151,6 +150,8 @@ h1 em {
   position: relative;
   margin: 0;
   isolation: isolate;
+  overflow: clip;
+  overflow-clip-margin: 10px;
 }
 .model {
   width: 100%;
@@ -245,8 +246,6 @@ h2 {
 .project {
   padding: 22px 24px 22px 0;
   border-bottom: 1px solid #d8b9b4;
-  display: flex;
-  flex-direction: column;
 }
 .project:nth-child(even) {
   padding-left: 27px;
@@ -278,12 +277,7 @@ h2 {
   color: #62404a;
 }
 .project p:not([class]) {
-  margin: 10px 0 17px;
-}
-.stack {
-  margin: auto 0 0;
-  color: #71394a;
-  letter-spacing: 0.025em;
+  margin: 10px 0 0;
 }
 .more {
   display: grid;
@@ -291,6 +285,42 @@ h2 {
   gap: 27px;
   margin-top: 22px;
   font-size: 14px;
+}
+.toolkit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 42px;
+  padding-top: 30px;
+  border-top: 1px solid #d8b9b4;
+}
+.toolkit h2 {
+  font-size: clamp(34px, 4vw, 56px);
+}
+.stack-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+.stack-list > div {
+  display: grid;
+  grid-template-columns: minmax(104px, 0.8fr) minmax(0, 1.5fr);
+  gap: 12px;
+  align-items: baseline;
+  background: #f4dfda;
+  border-left: 3px solid #94354a;
+  border-radius: 3px;
+  padding: 9px 12px;
+  font-size: 14px;
+}
+.stack-list dt {
+  color: #7c273d;
+  font-weight: 700;
+}
+.stack-list dd {
+  margin: 0;
+  overflow-wrap: anywhere;
 }
 .about {
   display: grid;
@@ -339,6 +369,7 @@ h2 {
     padding: 4px 6px;
   }
   .hero,
+  .toolkit,
   .about {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -383,10 +414,4 @@ h2 {
 }
 .arrow {
   font-family: var(--serif);
-}
-@media (max-width: 650px) {
-  .specimen {
-    overflow: clip;
-    overflow-clip-margin: 10px;
-  }
 }
